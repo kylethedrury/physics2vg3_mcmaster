@@ -60,4 +60,4 @@ python main.py
 - `requirements.txt`: dependency list
 - `assets/`: local model assets used by the game
 - `src/tanks_game/`: game source files
-- `Assignment_Writeup.pdf`: compiled assignment write-up
+- `Overleaf.pdf`: compiled assignment write-up
